@@ -1,1 +1,1 @@
-Welcome to the web2py wiki!
+This the web2py GitHub wiki. web2py [issues](http://code.google.com/p/web2py/issues/list) are tracked at the web2py Google Code [site](http://code.google.com/p/web2py/).
