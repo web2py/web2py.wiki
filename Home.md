@@ -1,1 +1,1 @@
-This the web2py GitHub wiki. web2py [issues](http://code.google.com/p/web2py/issues/list) are tracked at the web2py Google Code [site](http://code.google.com/p/web2py/).
+This the web2py GitHub wiki. Everything you need to know is in the [README](https://github.com/web2py/web2py/blob/master/README.markdown)
